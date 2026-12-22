@@ -1,5 +1,5 @@
 ---
-title: "Hello World"
+title: "Hello-World"
 date: 2026-12-22
 ---
 # Purpose
